@@ -5,9 +5,8 @@
 
 ### 🧑‍💻 About me
 - 👨‍🏫 **Technical Trainer at Jetking Maninagar**, teaching **Cloud Computing with AI**, **BCA** and **Artificial Intelligence**
-- 🔐 Interested in **cybersecurity** and building things that are both useful and safe
 - 🌐 I build **web apps** end to end: database, back end, front end and deployment
-- 🎯 Looking for roles in **software development** (backend, full stack, frontend, app) and **cybersecurity**
+- 🎯 Looking for roles in **software development** (backend, full stack, frontend, app)
 - 📍 Based in **Ahmedabad, Gujarat**
 
 ### 🛠️ Tech I use
